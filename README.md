@@ -18,4 +18,3 @@ Gurren is a Minecraft client focused on utility, customization and performance. 
 ### ClickGUI
 
 A clean interface with organized module categories and customization options.
-![Gurren Client](ClickGUI_Menu.webp)
