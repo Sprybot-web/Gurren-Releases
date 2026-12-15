@@ -19,3 +19,4 @@ Player – AutoTool, BlockReach, PacketMine, Offhand and more.
 Client – ClickGUI, HUD, Fonts, Colors, DiscordRPC and FPSUnlock.
 
 All features currently displayed in the ClickGUI are working.
+![Gurren Client](ClickGUI_Menu.webp)
